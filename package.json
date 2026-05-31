@@ -1,0 +1,21 @@
+{
+  "name": "bot-spritee",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.0",
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "install": "^0.13.0",
+    "npm": "^11.16.0",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
